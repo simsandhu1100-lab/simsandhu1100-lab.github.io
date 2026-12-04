@@ -118,6 +118,9 @@ section { scroll-margin-top: 76px; }
 .video-meta { position: absolute; left: 20px; bottom: 16px; z-index: 2; font-size: 13px; color: var(--text); letter-spacing: 0.02em; display: flex; gap: 10px; align-items: center; }
 .video-meta .chip { background: rgba(11, 12, 14, 0.7); border: 1px solid var(--line); border-radius: 999px; padding: 4px 12px; }
 .video-caption { margin: 16px 2px 0; font-size: 14px; color: var(--text-muted); }
+.video-tip { display: flex; align-items: center; gap: 10px; margin: 18px 0 0; padding: 12px 16px; font-size: 16px; line-height: 1.4; color: var(--text); background: rgba(201, 168, 106, 0.08); border: 1px solid rgba(201, 168, 106, 0.45); border-radius: 12px; }
+.video-tip svg { flex: none; color: var(--accent); }
+.video-tip strong { color: var(--accent); font-weight: 600; }
 
 /* Bento */
 .bento { display: grid; grid-template-columns: repeat(6, 1fr); gap: 20px; }
@@ -308,7 +311,7 @@ section { scroll-margin-top: 76px; }
           <span class="video-meta"><span class="chip">Play intro</span><span>2 min 36 s</span></span>
         </button>
       </div>
-            <p class="video-caption">Tip: set the player speed to 1x for the full effect.</p>
+            <p class="video-tip"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Tip: set the player speed to <strong>1x</strong> for the full effect.</span></p>
             <p class="video-caption"><a class="textlink" href="#book">Book a Call</a></p>
     </div>
   </section>
